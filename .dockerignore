@@ -1,0 +1,10 @@
+.games-payload*
+blumi_games*
+restore_blumi_games.py
+casino_core.py
+casino_skins/
+.git/
+__pycache__/
+
+tests/
+*.zip
